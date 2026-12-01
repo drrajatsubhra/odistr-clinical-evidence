@@ -61,7 +61,10 @@ This repository contains clinical evidence and supporting documents for ODISTR, 
 - Mukhopadhyay, R. (2017). *Intranasal Steroid and Asthma*. Journal of Pediatrics & Child Care (Avens Publishing Group), 3(2):06.  
   ISSN: 2380-0534.  
 
-- Mukhopadhyay, R. (2025). *On-Demand Intranasal Steroid Therapy (ODISTR) in Asthma: A Novel Pediatric Airway Management Strategy*. Zenodo. https://doi.org/10.5281/zenodo.16805608  
+
+
+Mukhopadhyay, D. R. (2025). ODISTR – On Demand INTRANASAL STEROID THERAPY of Rajatsubhra: An Innovative Protocol for Pediatric Asthma Management. Zenodo. https://doi.org/10.5281/zenodo.15872171
+
 
 - Mukhopadhyay, R. (2025). *Ankush Pandit: Successful Management of Allergy and WALRI with ODISTR*. Case Documentation. [ankush_case_odistr.pdf]  
 
